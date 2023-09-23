@@ -8,3 +8,6 @@ Working notes for AR-Furniture.
 
 ### 2023-09-21
 - Extract the date formatting so the two paths can no longer disagree.
+
+### 2023-09-23
+- Extract the date formatting so the cost is paid once instead of once per page.
