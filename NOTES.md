@@ -11,3 +11,8 @@ Working notes for AR-Furniture.
 
 ### 2023-09-23
 - Extract the date formatting so the cost is paid once instead of once per page.
+
+### 2024-02-01
+- Tighten the error message so the reported count matches the count actually performed.
+- Split the request handler so the error survives the round trip instead of being flattened.
+- Simplify the date formatting so the same input no longer produces two different results.
