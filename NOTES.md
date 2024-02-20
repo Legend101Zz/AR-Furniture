@@ -16,3 +16,6 @@ Working notes for AR-Furniture.
 - Tighten the error message so the reported count matches the count actually performed.
 - Split the request handler so the error survives the round trip instead of being flattened.
 - Simplify the date formatting so the same input no longer produces two different results.
+
+### 2024-02-20
+- Refactor the read path so the two paths can no longer disagree.
