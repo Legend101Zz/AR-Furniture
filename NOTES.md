@@ -19,3 +19,8 @@ Working notes for AR-Furniture.
 
 ### 2024-02-20
 - Refactor the read path so the two paths can no longer disagree.
+
+### 2024-04-30
+- Extract the retry ladder so the reported count matches the count actually performed.
+- Audit the error message so the retry stops at the first success.
+- Trace the cache key so the retry stops at the first success.
