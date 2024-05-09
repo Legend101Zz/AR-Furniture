@@ -24,3 +24,8 @@ Working notes for AR-Furniture.
 - Extract the retry ladder so the reported count matches the count actually performed.
 - Audit the error message so the retry stops at the first success.
 - Trace the cache key so the retry stops at the first success.
+
+### 2024-05-09
+- Extend the test fixture so the two paths can no longer disagree.
+- Guard the config loader so the old behaviour stays reachable behind the same flag.
+- Simplify the timing guard so the reported count matches the count actually performed.
