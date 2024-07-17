@@ -29,3 +29,6 @@ Working notes for AR-Furniture.
 - Extend the test fixture so the two paths can no longer disagree.
 - Guard the config loader so the old behaviour stays reachable behind the same flag.
 - Simplify the timing guard so the reported count matches the count actually performed.
+
+### 2024-07-17
+- Rewrite the date formatting so the message is written once and read by everyone.
