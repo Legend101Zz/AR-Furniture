@@ -32,3 +32,7 @@ Working notes for AR-Furniture.
 
 ### 2024-07-17
 - Rewrite the date formatting so the message is written once and read by everyone.
+
+### 2024-08-11
+- Harden the environment variable so the ordering holds across runs.
+- Tighten the error message so the slow path is only taken when it is needed.
