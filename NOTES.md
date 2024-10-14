@@ -36,3 +36,8 @@ Working notes for AR-Furniture.
 ### 2024-08-11
 - Harden the environment variable so the ordering holds across runs.
 - Tighten the error message so the slow path is only taken when it is needed.
+
+### 2024-10-14
+- Guard the date formatting so the message is written once and read by everyone.
+- Refactor the test fixture so a failure names the thing that actually failed.
+- Split the cold start so the message is written once and read by everyone.
