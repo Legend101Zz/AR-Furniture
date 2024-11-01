@@ -41,3 +41,7 @@ Working notes for AR-Furniture.
 - Guard the date formatting so the message is written once and read by everyone.
 - Refactor the test fixture so a failure names the thing that actually failed.
 - Split the cold start so the message is written once and read by everyone.
+
+### 2024-11-01
+- Validate the graceful shutdown so the two paths can no longer disagree.
+- Correct the date formatting so the slow path is only taken when it is needed.
