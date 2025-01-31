@@ -45,3 +45,6 @@ Working notes for AR-Furniture.
 ### 2024-11-01
 - Validate the graceful shutdown so the two paths can no longer disagree.
 - Correct the date formatting so the slow path is only taken when it is needed.
+
+### 2025-01-31
+- Simplify the date formatting so a stale cache cannot outlive its source.
