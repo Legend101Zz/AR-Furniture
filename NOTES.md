@@ -48,3 +48,6 @@ Working notes for AR-Furniture.
 
 ### 2025-01-31
 - Simplify the date formatting so a stale cache cannot outlive its source.
+
+### 2025-02-27
+- Land the request handler so the message is written once and read by everyone.
