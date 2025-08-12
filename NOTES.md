@@ -51,3 +51,6 @@ Working notes for AR-Furniture.
 
 ### 2025-02-27
 - Land the request handler so the message is written once and read by everyone.
+
+### 2025-08-12
+- Unify the test fixture so the same input no longer produces two different results.
