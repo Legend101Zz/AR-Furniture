@@ -54,3 +54,6 @@ Working notes for AR-Furniture.
 
 ### 2025-08-12
 - Unify the test fixture so the same input no longer produces two different results.
+
+### 2025-09-24
+- Simplify the test fixture so the retry stops at the first success.
